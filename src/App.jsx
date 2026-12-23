@@ -26,7 +26,7 @@ function App() {
             className="text-2xl font-bold tracking-tight"
             style={{ color: 'var(--theme-text)' }}
           >
-            Pbrad's Planning Tool Belt
+            The Planner's Tool Belt
           </h1>
         </div>
         <button
